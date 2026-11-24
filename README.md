@@ -2,15 +2,15 @@
 
 ## Monitoring der sozialen Stadtentwicklung (2025)
 
-![enter image description here](https://github.com/MelvinPiater/GIS/blob/main/MSS_2025.png?raw=true)
+![Monitoring der sozialen Stadtentwicklung](MSS_2025.png)
 
 ## Bevölkerungsverteilungen in den Lebensweltlich orientierten Räumen Berlins (2019)
 
-![enter image description here](https://github.com/MelvinPiater/GIS/blob/main/LOR_2019.png?raw=true)
+![Lebensweltlich orientierte Räume](LOR_2019.png)
 
 ## Standortanalyse für die optimale ewige Nachtwanderung
 
-! (Standortanalyse_Ewige_Nacht.png)
+![Standortanalyse](Standortanalyse_Ewige_Nacht.png)
 
 
 
