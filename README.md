@@ -1,6 +1,6 @@
 # Grundlagen der Geoinformationssysteme
 
-## Monitoring der sozialen Stadtentwicklung (2025)
+## Monitoring der sozialen Stadtentwicklung (2023)
 
 ![Monitoring der sozialen Stadtentwicklung](MSS_2025.png)
 
