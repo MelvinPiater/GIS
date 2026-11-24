@@ -10,6 +10,7 @@
 
 ## Standortanalyse für die optimale ewige Nachtwanderung
 
-![enter image description here](https://github.com/MelvinPiater/GIS/blob/main/Standortanalyse_Ewige_Nacht.png?raw=true)
+! (Standortanalyse_Ewige_Nacht.png)
+
 
 
