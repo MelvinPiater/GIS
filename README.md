@@ -12,7 +12,7 @@
 
 ![Standortanalyse](Standortanalyse_Ewige_Nacht.png)
 
-## Standortanalyse für die optimale ewige Nachtwanderung unter Berücksichtigung der Hanglage
+## Erweiterte Standortanalyse unter Berücksichtigung der Hanglage
 
 ![Standortanalyse](Standortanalyse_mit_Hang.png)
 
