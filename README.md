@@ -14,7 +14,7 @@
 
 ## Erweiterte Standortanalyse unter Berücksichtigung der Hanglage
 
-![Standortanalyse](Standortanalyse_mit_Hang.png)
+![Standortanalyse](Standortanalyse_mit_Hang.png) 
 
 
 
