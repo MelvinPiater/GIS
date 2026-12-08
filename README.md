@@ -25,8 +25,7 @@ Bevölkerungsdichte, klassifiziert in Quantilen  \
 Die Quantils-Methode teilt die Planungsräume so in Klassen ein, dass jede Klasse gleich viele Räume enthält (hier fünf Klassen mit sehr engen unteren Grenzen). Jede Farbe erscheint damit auf ungefähr gleich vielen Flächen, das Kartenbild wirkt kontrastreich und ausgewogen.  \
 Der Preis: Nahe beieinanderliegende Werte können in unterschiedliche Klassen fallen und die Klassengrenzen werden unterschiedlich weit auseinanderliegend dargestellt.
 
-Bevölkerungsdichte, klassifiziert in gleichen Intervallen  \
-
+Bevölkerungsdichte, klassifiziert in gleichen Intervallen
 Hier ist der Wertebereich in vier gleich breite Klassen geteilt. Das Verfahren ist leicht nachvollziehbar und die Klassengrenzen direkt vergleichbar, aber wenn viele Werte im unteren Bereich liegen und wenige Extreme die Skala aufspannen, landet der Großteil der Räume in der untersten Klasse.
 
 Genau das ist hier zu erkennen. Fast die gesamte Karte erscheint hell, nur vereinzelte Kieze im Zentrum heben sich ab. Die Methode ist für solche Verteilungen wie hier meist wenig geeignet.
