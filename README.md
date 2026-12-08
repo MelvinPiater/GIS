@@ -27,9 +27,10 @@ Der Preis: Nahe beieinanderliegende Werte können in unterschiedliche Klassen fa
   \
 Bevölkerungsdichte, klassifiziert in gleichen Intervallen  \ 
 Hier ist der Wertebereich in vier gleich breite Klassen geteilt. Das Verfahren ist leicht nachvollziehbar und die Klassengrenzen direkt vergleichbar, aber wenn viele Werte im unteren Bereich liegen und wenige Extreme die Skala aufspannen, landet der Großteil der Räume in der untersten Klasse.  \ 
-Genau das ist hier zu erkennen. Fast die gesamte Karte erscheint hell, nur vereinzelte Kieze im Zentrum heben sich ab. Die Methode ist für solche Verteilungen wie hier meist wenig geeignet.  \
+
+Genau das ist hier zu erkennen. Fast die gesamte Karte erscheint hell, nur vereinzelte Kieze im Zentrum heben sich ab. Die Methode ist für solche Verteilungen wie hier meist wenig geeignet.
   \
-Der Vergleich der vier Karten liefert die eigentliche Aussage. Derselbe Sachverhalt, dieselben Daten, vier sehr unterschiedliche Realitäten. Für die Bewertung einer Bevölkerungsverteilung ist die Dichte das adäquate Maß, während die Wahl der Klassifizierungsmethode davon abhängt, was kommuniziert werden soll. Jenks für eine datengetreue Abbildung, Quantile für einen Mustervergleich zwischen vielen Räumen, gleiche Intervalle für anschauliche Wertebereiche.  \
+Der Vergleich der vier Karten liefert die eigentliche Aussage. Derselbe Sachverhalt, dieselben Daten, vier sehr unterschiedliche Realitäten. Für die Bewertung einer Bevölkerungsverteilung ist die Dichte das adäquate Maß, während die Wahl der Klassifizierungsmethode davon abhängt, was kommuniziert werden soll. Jenks für eine datengetreue Abbildung, Quantile für einen Mustervergleich zwischen vielen Räumen, gleiche Intervalle für anschauliche Wertebereiche.
 
 
 ## Standortanalyse für die optimale ewige Nachtwanderung
