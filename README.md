@@ -16,16 +16,17 @@ Während der Großteil der besiedelten Flächen mittlere Statuswerte aufweist, k
 Die Karte "Ein Sachverhalt, vier Realitäten" zeigt dieselbe Bevölkerungsdatenlage Berlins aus 2019 in vier verschiedenen Auswertungen und macht damit ein Kernproblem der Kartographie sichtbar. Die Wahl der Klassifizierungsmethode bestimmt, welches Bild der Stadt entsteht. 
 
 Absolute Bevölkerung, klassifiziert nach Jenks (Natural Breaks)  \
-Dargestellt ist die Einwohnerzahl je Planungsraum in fünf Klassen. Die Jenks-Methode sucht Klassengrenzen an natürlichen Bruchstellen in der Datenverteilung, sodass innerhalb einer Klasse möglichst ähnliche und zwischen den Klassen möglichst unterschiedliche Werte liegen. Das Ergebnis bildet die tatsächliche Streuung der Daten getreu ab. Sie betont die großen, aber weniger dicht besiedelten Planungsräume am Stadtrand, etwa in Marzahn-Hellersdorf oder Reinickendorf, die hier dunkel erscheinen, obwohl ihre Dichte niedrig ist.  \
+Dargestellt ist die Einwohnerzahl je Planungsraum in fünf Klassen. Die Jenks-Methode sucht Klassengrenzen an natürlichen Bruchstellen in der Datenverteilung, sodass innerhalb einer Klasse möglichst ähnliche und zwischen den Klassen möglichst unterschiedliche Werte liegen. Das Ergebnis bildet die tatsächliche Streuung der Daten getreu ab. Sie betont die großen, aber weniger dicht besiedelten Planungsräume am Stadtrand, etwa in Marzahn-Hellersdorf oder Reinickendorf, die hier dunkel erscheinen, obwohl ihre Dichte niedrig ist.
 
 Bevölkerungsdichte, klassifiziert nach Jenks  \
 Bezugsgröße ist hier die Einwohnerzahl je Quadratkilometer (ebenfalls in fünf Jenks-Klassen). Der Wechsel von der absoluten Zahl zur Dichte verändert das Bild grundlegend. Die dunklen Flächen wandern vom Stadtrand ins Zentrum, weil dicht besiedelte Kieze nun dominieren, während große Randbezirke heller dargestellt werden. Erst die Flächenbezogenheit macht die Karte räumlich aussagekräftig.
 
 Bevölkerungsdichte, klassifiziert in Quantilen  \
 Die Quantils-Methode teilt die Planungsräume so in Klassen ein, dass jede Klasse gleich viele Räume enthält (hier fünf Klassen mit sehr engen unteren Grenzen). Jede Farbe erscheint damit auf ungefähr gleich vielen Flächen, das Kartenbild wirkt kontrastreich und ausgewogen.  \
-Der Preis: Nahe beieinanderliegende Werte können in unterschiedliche Klassen fallen und die Klassengrenzen werden unterschiedlich weit auseinanderliegend dargestellt.  \
+Der Preis: Nahe beieinanderliegende Werte können in unterschiedliche Klassen fallen und die Klassengrenzen werden unterschiedlich weit auseinanderliegend dargestellt.
 
-Bevölkerungsdichte, klassifiziert in gleichen Intervallen
+Bevölkerungsdichte, klassifiziert in gleichen Intervallen  \
+
 Hier ist der Wertebereich in vier gleich breite Klassen geteilt. Das Verfahren ist leicht nachvollziehbar und die Klassengrenzen direkt vergleichbar, aber wenn viele Werte im unteren Bereich liegen und wenige Extreme die Skala aufspannen, landet der Großteil der Räume in der untersten Klasse.
 
 Genau das ist hier zu erkennen. Fast die gesamte Karte erscheint hell, nur vereinzelte Kieze im Zentrum heben sich ab. Die Methode ist für solche Verteilungen wie hier meist wenig geeignet.
